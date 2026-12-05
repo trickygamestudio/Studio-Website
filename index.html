@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tricky Games Studio | Casual mobile games</title>
+  <meta name="description" content="Tricky Games Studio is an indie studio making short, casual mobile games.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#home" class="logo"><span class="logo-mark">T</span>Tricky <span class="alt">Games</span></a>
+    <nav>
+      <button class="menu-toggle" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      <ul id="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <span class="badge">Indie mobile game studio</span>
+      <h1>Small games.<br><span class="hl">Tricky</span> fun.</h1>
+      <p>We make short mobile games you can learn in a few seconds. Each one has a twist that takes a while to master.</p>
+      <a href="#games" class="btn">See our games</a>
+      <a href="privacy.html" class="btn ghost">Privacy Policy</a>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>About us</h2>
+        <p>Tricky Games Studio is a small independent team making casual games. A round fits into a coffee break, the controls are simple, and the games are light-hearted enough for the whole family.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Our games</h2>
+        <p>We'll add store links as each game launches.</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="game">
+          <div class="game-art g4">🎨</div>
+          <div class="game-body">
+            <h3>Paint Popper 3D</h3>
+            <p>Roll into falling paint balls to splash the floor, and cover 70% of it in the target colour to win the level.</p>
+            <span class="tag">Coming soon</span>
+            <a class="game-link" href="paint-popper-privacy.html">Privacy policy</a>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art g1">🦎</div>
+          <div class="game-body">
+            <h3>Gecko Feast 3D</h3>
+            <p>A hungry gecko eats snacks and grows bigger in this 3D arcade game.</p>
+            <span class="tag">Coming soon</span>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art g2">💥</div>
+          <div class="game-body">
+            <h3>Merge Blast 3D</h3>
+            <p>Merge matching pieces to set off chain reactions.</p>
+            <span class="tag">Coming soon</span>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art g3">♟️</div>
+          <div class="game-body">
+            <h3>Pawn Evo</h3>
+            <p>Start as a pawn and evolve into stronger pieces.</p>
+            <span class="tag">Coming soon</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap contact-box">
+      <div class="section-head">
+        <h2>Get in touch</h2>
+        <p>Email us with questions, feedback, bug reports or business enquiries.</p>
+      </div>
+      <a class="btn" href="mailto:trickygamestudio@gmail.com">trickygamestudio@gmail.com</a>
+      <p class="small">By contacting us you confirm you've read our <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Tricky Games Studio. All rights reserved.</div>
+    <div>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:trickygamestudio@gmail.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
