@@ -3,26 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tricky Games Studio | Casual mobile games</title>
-  <meta name="description" content="Tricky Games Studio is an indie studio making short, casual mobile games.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+  <title>Tricky Games Studio | Casual mobile and web games</title>
+  <meta name="description" content="Tricky Games Studio makes short casual games for mobile and the web, including Paint Popper 3D, Gecko Feast 3D, Merge Blast 3D and Pawn Evolution.">
+  <meta property="og:title" content="Tricky Games Studio">
+  <meta property="og:description" content="Short casual games for mobile and the web.">
+  <meta property="og:image" content="assets/img/gecko-feast.webp">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bagel+Fat+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a href="#home" class="logo"><span class="logo-mark">T</span>Tricky <span class="alt">Games</span></a>
-    <nav>
-      <button class="menu-toggle" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-      <ul id="nav">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
+    <a href="index.html" class="logo" aria-label="Tricky Games Studio home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#EF476F" d="M92.4 50.0 L95.1 54.7 L95.3 59.6 L92.5 63.8 L87.6 66.7 L82.0 68.5 L77.1 69.7 L73.5 71.2 L71.0 73.4 L69.0 76.2 L66.9 79.3 L64.4 82.4 L61.5 85.4 L58.2 88.4 L54.3 91.2 L50.0 92.9 L45.5 93.0 L41.3 90.9 L37.9 87.2 L35.3 83.0 L32.9 79.6 L29.9 77.7 L25.8 76.9 L20.9 76.2 L16.2 74.6 L12.8 71.5 L11.4 67.2 L12.0 62.4 L13.5 57.8 L15.1 53.7 L16.4 50.0 L17.3 46.6 L18.0 43.2 L18.5 39.8 L18.7 36.1 L18.5 31.8 L18.0 26.7 L18.0 21.2 L19.4 16.0 L22.7 12.4 L27.6 11.2 L33.2 12.4 L38.6 14.8 L43.0 17.0 L46.6 17.8 L50.0 16.9 L53.7 15.2 L57.7 13.7 L61.9 13.3 L66.0 14.2 L69.6 16.1 L72.9 18.5 L75.8 21.3 L78.3 24.6 L79.9 28.2 L80.9 32.2 L81.4 36.0 L82.6 39.4 L84.9 42.6 L88.5 46.0Z"/><circle cx="90" cy="84" r="6" fill="#EF476F"/><text x="50" y="68" text-anchor="middle" font-family="Bagel Fat One, Arial Rounded MT Bold, sans-serif" font-size="50" fill="#073B4C">T</text></svg>
+      <span>Tricky Games</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
         <li><a href="#games">Games</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li class="optional"><a href="#studio">Contact</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
     </nav>
@@ -30,94 +33,103 @@
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="wrap">
-      <span class="badge">Indie mobile game studio</span>
-      <h1>Small games.<br><span class="hl">Tricky</span> fun.</h1>
-      <p>We make short mobile games you can learn in a few seconds. Each one has a twist that takes a while to master.</p>
-      <a href="#games" class="btn">See our games</a>
-      <a href="privacy.html" class="btn ghost">Privacy Policy</a>
+  <section class="hero" aria-label="Introduction">
+    <canvas id="splat-floor" aria-hidden="true"></canvas>
+    <div class="wrap hero-copy">
+      <h1>Small games.<br>Tricky fun.</h1>
+      <p class="hero-lede">We make short casual games for phones and the web, each with one simple idea and a twist.</p>
+      <div class="hero-actions">
+        <a href="#games" class="btn">See our games</a>
+      </div>
     </div>
+    <p class="hint">Tap anywhere to splat</p>
   </section>
 
-  <section class="alt" id="about">
+  <section class="featured" id="games" aria-labelledby="pp-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2>About us</h2>
-        <p>Tricky Games Studio is a small independent team making casual games. A round fits into a coffee break, the controls are simple, and the games are light-hearted enough for the whole family.</p>
+      <div>
+        <p class="status" style="--dot: var(--pink)">Our next release</p>
+        <div class="game-title">
+          <img src="assets/img/paint-popper-icon.webp" alt="" width="72" height="72">
+          <h2 id="pp-title">Paint Popper 3D</h2>
+        </div>
+        <p class="pitch">Roll into falling paint balls to splash the floor. Cover 70% of it in the target colour before the time or your pops run out.</p>
+        <ul class="facts">
+          <li>One-thumb controls</li>
+          <li>A daily challenge level</li>
+          <li>Coming to Android first</li>
+        </ul>
+        <div class="links">
+          <a href="mailto:trickygamestudio@gmail.com?subject=Paint%20Popper%203D" class="btn">Ask about Paint Popper</a>
+          <a href="paint-popper-privacy.html">Privacy policy</a>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone back"><img src="assets/img/paint-popper-title.webp" alt="Paint Popper 3D title screen" width="540" height="1170" loading="lazy"></div>
+        <div class="phone front"><img src="assets/img/paint-popper-play.webp" alt="A Paint Popper 3D level with the floor half covered in green paint" width="540" height="1170" loading="lazy"></div>
       </div>
     </div>
   </section>
 
-  <section id="games">
+  <section class="more" aria-labelledby="more-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Our games</h2>
-        <p>We'll add store links as each game launches.</p>
-      </div>
-      <div class="grid grid-2">
-        <article class="game">
-          <div class="game-art g4">🎨</div>
-          <div class="game-body">
-            <h3>Paint Popper 3D</h3>
-            <p>Roll into falling paint balls to splash the floor, and cover 70% of it in the target colour to win the level.</p>
-            <span class="tag">Coming soon</span>
-            <a class="game-link" href="paint-popper-privacy.html">Privacy policy</a>
-          </div>
-        </article>
-        <article class="game">
-          <div class="game-art g1">🦎</div>
-          <div class="game-body">
+      <h2 id="more-title">Also in the works</h2>
+      <p class="intro">These are in development. Each gets its own page and store links when it launches.</p>
+      <div class="tiles">
+        <article class="tile gecko">
+          <div class="art"><img src="assets/img/gecko-feast.webp" alt="Gecko Feast key art: a green gecko sticking out its tongue at a butterfly" width="1280" height="720" loading="lazy"></div>
+          <div class="copy">
             <h3>Gecko Feast 3D</h3>
-            <p>A hungry gecko eats snacks and grows bigger in this 3D arcade game.</p>
-            <span class="tag">Coming soon</span>
+            <p>A puzzle game about hungry geckos. Launch them in the right order so each one runs a lap and catches the bugs of its colour. No timers and no lives.</p>
+            <p class="status">For mobile and web</p>
           </div>
         </article>
-        <article class="game">
-          <div class="game-art g2">💥</div>
-          <div class="game-body">
+        <article class="tile merge">
+          <div class="art"><img src="assets/img/merge-blast-play.webp" alt="Merge Blast 3D level with cannons lined up on a wall" width="540" height="960" loading="lazy"></div>
+          <div class="copy">
             <h3>Merge Blast 3D</h3>
-            <p>Merge matching pieces to set off chain reactions.</p>
-            <span class="tag">Coming soon</span>
+            <p>Merge matching cannons up a 15-tier chain, then hold your wall against waves of enemies and bosses.</p>
+            <p class="status">For Android</p>
           </div>
         </article>
-        <article class="game">
-          <div class="game-art g3">♟️</div>
-          <div class="game-body">
-            <h3>Pawn Evo</h3>
-            <p>Start as a pawn and evolve into stronger pieces.</p>
-            <span class="tag">Coming soon</span>
+        <article class="tile pawn">
+          <div class="art"><img src="assets/img/pawn-evolution.webp" alt="Pawn Evolution cover: an ivory pawn with the shadow of a queen behind it" width="600" height="900" loading="lazy"></div>
+          <div class="copy">
+            <h3>Pawn Evolution</h3>
+            <p>A chess puzzle where you are one piece. Enemies never move, but they attack like chess pieces. Capture them all before your moves run out.</p>
+            <p class="status">For Android and web</p>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="alt" id="contact">
-    <div class="wrap contact-box">
-      <div class="section-head">
-        <h2>Get in touch</h2>
-        <p>Email us with questions, feedback, bug reports or business enquiries.</p>
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="wrap">
+      <div>
+        <h2 id="studio-title">Who we are</h2>
+        <p>Tricky Games Studio is a small independent team making casual games. We want each round to fit into a coffee break and the games to be light enough for the whole family.</p>
+        <p>Players, publishers and press can reach us by email.</p>
       </div>
-      <a class="btn" href="mailto:trickygamestudio@gmail.com">trickygamestudio@gmail.com</a>
-      <p class="small">By contacting us you confirm you've read our <a href="privacy.html">Privacy Policy</a>.</p>
+      <div>
+        <a class="btn" href="mailto:trickygamestudio@gmail.com">trickygamestudio@gmail.com</a>
+        <p class="small">By contacting us you confirm you've read our <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div>© <span id="year">2026</span> Tricky Games Studio. All rights reserved.</div>
-    <div>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:trickygamestudio@gmail.com">Contact</a>
-    </div>
+    <div>© <span id="year">2026</span> Tricky Games Studio</div>
+    <ul aria-label="Privacy policies">
+      <li><a href="privacy.html">Studio privacy policy</a></li>
+      <li><a href="paint-popper-privacy.html">Paint Popper 3D privacy policy</a></li>
+    </ul>
   </div>
 </footer>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
-</script>
+<script src="assets/splat.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
