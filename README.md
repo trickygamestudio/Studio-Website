@@ -6,6 +6,7 @@ Static website for Tricky Games Studio. Right now it hosts the studio landing pa
 
 - `index.html` – landing page (Home, About, Games, Contact)
 - `privacy.html` – Privacy Policy
+- `paint-popper-privacy.html`, `geckofeast-privacy-policy.html`, `merge-cannons-privacy-policy.html` – per-game policies. The games link to these URLs, so do not rename the files.
 - `assets/style.css` – shared styles
 
 ## Publish with GitHub Pages
